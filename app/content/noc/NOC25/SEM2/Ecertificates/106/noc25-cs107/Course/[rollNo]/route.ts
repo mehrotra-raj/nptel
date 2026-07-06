@@ -15,7 +15,7 @@ export async function GET(
     }
 
     // Read the PDF from the public directory
-    const pdfPath = path.join(process.cwd(), "public", "Cloud Computing_12317088.pdf.pdf");
+    const pdfPath = path.join(process.cwd(), "public", "Social_Networks_12317144.pdf");
     const pdfBytes = fs.readFileSync(pdfPath);
 
     // Return the PDF response with proper headers to open in native viewer
